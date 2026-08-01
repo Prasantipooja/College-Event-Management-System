@@ -1,0 +1,22 @@
+
+<h2>Admin Dashboard</h2>
+ 
+<form id="eventForm">
+<input class="form-control" placeholder="Event Title" id="title">
+<input class="form-control" type="date" id="date">
+<input class="form-control" placeholder="Venue" id="venue">
+<button class="btn btn-primary mt-2">Create Event</button>
+</form>
+ 
+<script src="js/api.js"></script>
+<script>
+document.getElementById("eventForm").onsubmit = (e)=>{
+    e.preventDefault();
+    API.createEvent({
+        title: title.value,
+        date: date.value,
+        venue: venue.value
+    });
+    alert("Event Created");
+}
+</script>
